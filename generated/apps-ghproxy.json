@@ -348,6 +348,16 @@
       },
       "versions": [
         {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "date": "2026-11-30T19:57:32Z",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\n- Improved source search: search installed sources by URL and alternate names.\n- Fixed webtoon reader incorrectly marking chapters as read.\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.",
+          "downloadURL": "https://gh-proxy.org/https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0",
+          "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18"
+        },
+        {
           "version": "0.9",
           "buildVersion": "4",
           "date": "2026-10-16T22:25:27Z",
@@ -436,16 +446,6 @@
           "size": 5818726,
           "minOSVersion": "15.0",
           "sha256": "0490e3c9750a44a8e2d6126dda772bd3d28a1315400abb25839af3c993bac5fb"
-        },
-        {
-          "version": "0.7.1",
-          "buildVersion": "2",
-          "date": "2025-08-07T18:14:37Z",
-          "localizedDescription": "- Tap zones: tap the sides of the screen to switch pages without needing to swipe.\n- Download manager: view and read all downloaded chapters, and see more detailed storage usage.\n- Image upscaling (experimental): download ML image upscaling models to improve low quality images while reading. Note that this can increase the time it takes for images to load, especially for slower/older devices, and is still very much an experimental feature.\n- Keyboard support: use a connected keyboard (or if you’re just using macOS) to turn pages.\n- Custom series covers: select from alternate covers if a source provides them, or upload your own cover images.\n- Rewritten History tab: it should hopefully look pretty much the same… but be a bit less buggy! The excessive stuttering, long loading times, and needless reloading in some cases were fixed.\n- Other features and fixes:\n    - Manual page image reload option (if a page loads incorrectly)\n    - Uploading local files should actually work now\n    - Tracker searching now has a toggle-able filter for NSFW results\n    - …and more!",
-          "downloadURL": "https://gh-proxy.org/https://github.com/Aidoku/Aidoku/releases/download/v0.7.1/Aidoku.ipa",
-          "size": 5619068,
-          "minOSVersion": "15.0",
-          "sha256": "f33f998a402f8e688dc91acf9b1ee61dfd8ee1b7d09744400adaedeaf03b0772"
         }
       ],
       "appPermissions": {
