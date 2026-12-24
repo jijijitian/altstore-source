@@ -264,6 +264,23 @@ export const APPS: AppConfig[] = [
     privacy: {},
     maxVersions: 10,
   },
+  {
+    key: 'hana',
+    repo: 'celia-sh/hana',
+    name: 'Hana',
+    bundleIdentifier: 'sh.celia.hana',
+    developerName: 'celia-sh',
+    subtitle: 'Hanime1 第三方客户端',
+    description:
+      '使用 SwiftUI 构建的 Hanime1 第三方客户端，面向 iOS、iPadOS 与 macOS。支持首页发现与横幅推荐、视频搜索筛选、观看记录、收藏与播放清单、评论与清晰度选择，内置 AVKit 播放器（画中画、循环播放、长按倍速、进度恢复）、HKeyframes 关键帧与下载队列管理。\n\n配套仓库：https://github.com/celia-sh/hana',
+    iconFile: 'hana.png',
+    tintColor: '#8C1A24',
+    category: 'entertainment',
+    screenshots: { iphone: [], ipad: [] },
+    entitlements: [],
+    privacy: {},
+    maxVersions: 10,
+  },
 ]
 
 export const MIRROR_PREFIX = 'https://gh-proxy.org/'
@@ -273,7 +290,7 @@ export const SOURCE = {
   identifier: 'io.github.jijijitian.altstore-source',
   subtitle: '自用 AltStore / SideStore 软件源',
   description:
-    '个人自用的 AltStore / SideStore 软件源，收录以下开源项目的 iOS 版本：Animeko、Kazumi、Aidoku、轻书架、Wild、Yomiru、LightNovelReader、轻小说文库。所有安装包均来自各项目 GitHub Releases 的未签名 IPA，由客户端使用本地证书签名后安装。\n\n配套仓库：\nhttps://github.com/open-ani/animeko\nhttps://github.com/Predidit/Kazumi\nhttps://github.com/LightNovelShelf/Flutter\nhttps://github.com/niuhuan/wild\nhttps://github.com/hesitation-snow/Yomiru\nhttps://github.com/Aidoku/Aidoku\nhttps://github.com/komorebiiluvu/LightNovelReader-For-IOS\nhttps://github.com/jijijitian/light-novel-library_Wenku8_iOS',
+    '个人自用的 AltStore / SideStore 软件源，收录以下开源项目的 iOS 版本：Animeko、Kazumi、Aidoku、轻书架、Wild、Yomiru、LightNovelReader、轻小说文库、Hana。所有安装包均来自各项目 GitHub Releases 的未签名 IPA，由客户端使用本地证书签名后安装。\n\n配套仓库：\nhttps://github.com/open-ani/animeko\nhttps://github.com/Predidit/Kazumi\nhttps://github.com/LightNovelShelf/Flutter\nhttps://github.com/niuhuan/wild\nhttps://github.com/hesitation-snow/Yomiru\nhttps://github.com/Aidoku/Aidoku\nhttps://github.com/komorebiiluvu/LightNovelReader-For-IOS\nhttps://github.com/jijijitian/light-novel-library_Wenku8_iOS\nhttps://github.com/celia-sh/hana',
   repo: 'jijijitian/altstore-source',
   branch: 'main',
   file: 'generated/apps.json',
