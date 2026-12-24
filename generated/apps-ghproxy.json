@@ -2,7 +2,7 @@
   "name": "Altstore Source · 中转",
   "identifier": "io.github.jijijitian.altstore-source.ghproxy",
   "subtitle": "自用 AltStore / SideStore 软件源 · gh-proxy 中转",
-  "description": "个人自用的 AltStore / SideStore 软件源，收录以下开源项目的 iOS 版本：Animeko、Kazumi、Aidoku、轻书架、Wild、Yomiru、LightNovelReader、轻小说文库。所有安装包均来自各项目 GitHub Releases 的未签名 IPA，由客户端使用本地证书签名后安装。\n\n配套仓库：\nhttps://github.com/open-ani/animeko\nhttps://github.com/Predidit/Kazumi\nhttps://github.com/LightNovelShelf/Flutter\nhttps://github.com/niuhuan/wild\nhttps://github.com/hesitation-snow/Yomiru\nhttps://github.com/Aidoku/Aidoku\nhttps://github.com/komorebiiluvu/LightNovelReader-For-IOS\nhttps://github.com/jijijitian/light-novel-library_Wenku8_iOS\n\n本源的图片与安装包均通过 https://gh-proxy.org/ 中转下载，适用于 GitHub 直连不稳定的网络环境。",
+  "description": "个人自用的 AltStore / SideStore 软件源，收录以下开源项目的 iOS 版本：Animeko、Kazumi、Aidoku、轻书架、Wild、Yomiru、LightNovelReader、轻小说文库、Hana。所有安装包均来自各项目 GitHub Releases 的未签名 IPA，由客户端使用本地证书签名后安装。\n\n配套仓库：\nhttps://github.com/open-ani/animeko\nhttps://github.com/Predidit/Kazumi\nhttps://github.com/LightNovelShelf/Flutter\nhttps://github.com/niuhuan/wild\nhttps://github.com/hesitation-snow/Yomiru\nhttps://github.com/Aidoku/Aidoku\nhttps://github.com/komorebiiluvu/LightNovelReader-For-IOS\nhttps://github.com/jijijitian/light-novel-library_Wenku8_iOS\nhttps://github.com/celia-sh/hana\n\n本源的图片与安装包均通过 https://gh-proxy.org/ 中转下载，适用于 GitHub 直连不稳定的网络环境。",
   "iconURL": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/assets/icon.png",
   "headerURL": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/assets/header.png",
   "sourceURL": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/generated/apps-ghproxy.json",
@@ -1052,6 +1052,36 @@
           "size": 7323439,
           "minOSVersion": "17.0",
           "sha256": "2835dc201d24bd11c43de9abd3e7fc042d53ef6b3b90b0f18845cb2a491a978a"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Hana",
+      "bundleIdentifier": "sh.celia.hana",
+      "developerName": "celia-sh",
+      "subtitle": "Hanime1 第三方客户端",
+      "localizedDescription": "使用 SwiftUI 构建的 Hanime1 第三方客户端，面向 iOS、iPadOS 与 macOS。支持首页发现与横幅推荐、视频搜索筛选、观看记录、收藏与播放清单、评论与清晰度选择，内置 AVKit 播放器（画中画、循环播放、长按倍速、进度恢复）、HKeyframes 关键帧与下载队列管理。\n\n配套仓库：https://github.com/celia-sh/hana",
+      "iconURL": "https://gh-proxy.org/https://raw.githubusercontent.com/jijijitian/altstore-source/main/assets/icons/hana.png",
+      "tintColor": "#8C1A24",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [],
+        "ipad": []
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "45",
+          "date": "2026-08-27T09:13:24Z",
+          "localizedDescription": "## What's Changed 🧐\n\n### 摘要\n\n - 优化视频详情页、系列横向滚动和相关推荐布局。\n - 改进播放列表弹窗交互。\n - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。\n - 更改后台下载会话标识。\n - 调整订阅控件、标签标题、间距和界面适配。\n - 增加 Cloudflare、会话、收藏、滚动布局等测试。\n\n### 工程\n\n- 仓库迁移到 celia-sh 下，欢迎 PR。\n\n## 说明\n\n小修小补。\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️\n了解其它项目：[**celia-sh/Novella**](https://github.com/celia-sh/Novella) 📚\n闲聊吹水 / 反馈问题：[**点此加入**](https://t.me/+xNDJEfc_naRlMGEx) ✈️",
+          "downloadURL": "https://gh-proxy.org/https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
+          "size": 5181163,
+          "minOSVersion": "26.0",
+          "sha256": "4150dfd231e5be0c9af186bb12136e86967ac6443644d62db38cfb6f56e1e47f"
         }
       ],
       "appPermissions": {
