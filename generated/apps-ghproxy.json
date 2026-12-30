@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "6.5.1",
+          "buildVersion": "6.5.199",
+          "date": "2026-12-30T00:22:07Z",
+          "localizedDescription": "- 修复 macOS 13.3 至 15.3 系统上无法播放视频的问题\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.0...v6.5.1",
+          "downloadURL": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460,
+          "minOSVersion": "16.0",
+          "sha256": "1535ad4fb2310c67d259ce3502862b7c1277a000097c69dfb8dc727a676f82fd"
+        },
+        {
           "version": "6.5.0",
           "buildVersion": "6.5.99",
           "date": "2026-12-29T13:30:57Z",
@@ -145,16 +155,6 @@
           "size": 30504854,
           "minOSVersion": "14.0",
           "sha256": "02b29bd984ff1cd55b5711e631096d01430217619ed3bd757886d9a4084ed47e"
-        },
-        {
-          "version": "5.6.0",
-          "buildVersion": "50600",
-          "date": "2026-05-28T19:26:21Z",
-          "localizedDescription": "- 首页推荐、放送日程、搜索和短评改用 Animeko 服务\n- 启用剧集评论表情回复，并优化评论区交互和显示效果\n- 优先使用弹弹 play 的 Bangumi ID 映射，提升条目匹配准确性\n\n----\n\n- 增加更多验证码检测，并在离开剧集页后及时清理网页验证码资源\n- 更多界面文本支持多语言显示 (#2930 by @Mystery406)\n- 修复搜索结果使用键盘向下导航时可能选中无效位置的问题 (#3021 by @Mystery406)\n- 修复 macOS 退出后桌面端窗口大小无法保留的问题 (#3032 by @SakuraKy)\n- 修复 Bangumi 登录过期提示中的 Snackbar 布局问题\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v5.5.2...v5.6.0",
-          "downloadURL": "https://gh-proxy.org/https://github.com/open-ani/animeko/releases/download/v5.6.0/ani-5.6.0.ipa",
-          "size": 30337983,
-          "minOSVersion": "14.0",
-          "sha256": "02de47403bcf80d168b91242a5f56b9a10b44264938a3ab132d9d7a14acd6b5f"
         }
       ],
       "appPermissions": {
