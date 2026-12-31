@@ -1085,10 +1085,30 @@
       },
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "84",
+          "date": "2026-12-31T19:15:54Z",
+          "localizedDescription": "## What's Changed 🧐\n\n### 新增\n\n- 支持 iPhone Duo，内屏和外屏分别排版，展开后视频详情页分为两栏显示。\n- macOS 的主导航移至窗口顶部的标签栏，设置窗口改为固定侧边栏。\n- 锁定屏幕和控制中心的「正在播放」会显示视频标题、作者和封面。\n\n### 改进\n\n- 轻点详情页的下载按钮现在会直接按「下载偏好」中的清晰度下载，长按可选择其他清晰度。\n- 在宽屏上，首页各分区只显示完整的行，可通过「查看全部」浏览其余视频。\n- 视频卡片更加简洁，并适配屏幕圆角和侧边栏。\n- 切换布局时，视频详情页会保留播放器和评论。\n- 视频开始播放前会持续显示封面。\n- 多选视频时，网格布局和滚动位置保持不变；订阅页的选择操作移至工具栏。\n- macOS 版跟随系统强调色，表单采用系统原生布局，并重新设计了搜索筛选窗口。\n- 排序菜单改用系统选择器，删除和退出登录等操作的确认改为居中提示框。\n- 移除了「我的」页面的计数和重复入口。\n- 合并了重复的设置项，从视频页点击标签或作者不再写入搜索历史。\n\n### 修复\n\n- 修复了在 iPhone Duo 外屏全屏播放后展开，内屏卡在竖屏的问题。\n- 修复了登录后「网络与站点」页面无响应的问题。\n- 修复了刷新过程中离开页面时提示「cancelled」的问题。\n- 修复了双栏布局中滚动条位置不正确的问题。\n\n### 变更\n\n- 现在仅支持通过网页登录。\n\n## 说明\n\n新年快乐～\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️",
+          "downloadURL": "https://gh-proxy.org/https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
+          "size": 8292933,
+          "minOSVersion": "26.0",
+          "sha256": "c43b8952c84ba5ffbb18de7a75e4f8fe91ad5d4d67ea131fda18c29647a77e95"
+        },
+        {
+          "version": "1.1.1",
+          "buildVersion": "46",
+          "date": "2026-12-31T09:40:01Z",
+          "localizedDescription": "## What's Changed 🧐\n\n### 修复\n\n- 适配网站视频源的新结构，视频地址改从新的字段读取。\n- 适配网站评论区改版，按新结构拆分每条评论并读取评论 ID。\n- 适配网站回复的新结构，读取每条回复及其点赞数。\n- 适配视频卡片的新结构，读取上传时间。\n- 适配网站新的播放清单删除方式。\n\n### 新增\n\n- 评论支持分批加载，不再只显示前 100 条；按「最早」「赞最多」等排序时会先加载全部评论再排序。\n- 支持 4K 清晰度，可设为默认清晰度；默认清晰度缺失时选择不高于它的最高一档。\n- 搜索标签与网站同步：「1080p」换为「4K」，新增 12 个标签和「新番预告片」类型。\n\n### 改进\n\n- 搜索排序选项顺序与网站保持一致。\n- 清晰度列表按分辨率从高到低排列。\n\n### 工程\n\n- 增加视频源、评论、回复、卡片、清晰度、播放清单的站点兼容测试。\n- 清理无用代码，测试样例不再计入仓库语言统计。\n\n## 说明\n\n网站近期调整了视频、评论等页面结构，**建议尽快更新**。\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️",
+          "downloadURL": "https://gh-proxy.org/https://github.com/celia-sh/hana/releases/download/v1.1.1/Hana-iOS-1.1.1-46-unsigned.ipa",
+          "size": 5196659,
+          "minOSVersion": "26.0",
+          "sha256": "e99da4e9e00df8f92d8df20899d4679fd618c0b98ae6f1cc21fe32dcfbb6a0bd"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "45",
           "date": "2026-08-27T09:13:24Z",
-          "localizedDescription": "## What's Changed 🧐\n\n### 摘要\n\n - 优化视频详情页、系列横向滚动和相关推荐布局。\n - 改进播放列表弹窗交互。\n - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。\n - 更改后台下载会话标识。\n - 调整订阅控件、标签标题、间距和界面适配。\n - 增加 Cloudflare、会话、收藏、滚动布局等测试。\n\n### 工程\n\n- 仓库迁移到 celia-sh 下，欢迎 PR。\n\n## 说明\n\n小修小补。\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️\n了解其它项目：[**celia-sh/Novella**](https://github.com/celia-sh/Novella) 📚\n闲聊吹水 / 反馈问题：[**点此加入**](https://t.me/+xNDJEfc_naRlMGEx) ✈️",
+          "localizedDescription": "## What's Changed 🧐\n\n### 摘要\n\n - 优化视频详情页、系列横向滚动和相关推荐布局。\n - 改进播放列表弹窗交互。\n - 改进 Cloudflare 验证恢复、收藏同步、下载删除失败处理。\n - 更改后台下载会话标识。\n - 调整订阅控件、标签标题、间距和界面适配。\n - 增加 Cloudflare、会话、收藏、滚动布局等测试。\n\n### 工程\n\n- 仓库迁移到 celia-sh 下，欢迎 PR。\n\n## 说明\n\n小修小补。\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️",
           "downloadURL": "https://gh-proxy.org/https://github.com/celia-sh/hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
           "size": 5181163,
           "minOSVersion": "26.0",
