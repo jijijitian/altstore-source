@@ -1085,6 +1085,16 @@
       },
       "versions": [
         {
+          "version": "1.2.1",
+          "buildVersion": "93",
+          "date": "2027-01-01T10:56:20Z",
+          "localizedDescription": "## What's Changed 🧐\n\n### 修复\n\n- 修复了更新 App 后，已下载的视频在下载列表中闪现一下又消失的问题。\n- 修复了竖版视频全屏时被强制转为横屏的问题；现在会等读到视频尺寸后再判断，接近方形的视频不再旋转。\n- 修复了滑动订阅作者时卡顿的问题。\n- 修复了首页横幅在小屏 iPhone 上明明有空间、文字却被缩小的问题。\n- 修复了视频页「系列影片」中当前视频外多套一层卡片、封面高低不一的问题。\n- 修复了「网络与站点」中代理端口号被加上千位分隔符的问题。\n\n### 改进\n\n- 网页解析移至后台进行，加载页面时界面不再卡顿。\n- 停留在首页顶部时，横幅不再被顶部模糊遮挡。\n- 已看标记改为一个对勾。\n- 「网络与站点」中的各项使用各自的图标。\n\n### 变更\n\n- 封面的已看标记默认关闭，可在「设置 → 播放」中打开「显示已看标记」。\n\n## 说明\n\n如果更新后下载列表变空，视频文件并没有丢失，更新到此版本后会重新显示。\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️",
+          "downloadURL": "https://gh-proxy.org/https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+          "size": 8292014,
+          "minOSVersion": "26.0",
+          "sha256": "8c8ab4aaf8190c8bf78a2fb83153b56f298d7e442fd464c3221d1e15a613882f"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "84",
           "date": "2026-12-31T19:15:54Z",
