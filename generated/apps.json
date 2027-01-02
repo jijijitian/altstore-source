@@ -57,6 +57,16 @@
       },
       "versions": [
         {
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
+          "date": "2027-01-02T01:19:24Z",
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613,
+          "minOSVersion": "16.0",
+          "sha256": "31a73204e3bacd0cda490cac9a7e14d8c8d0dcf9e1bddfa910fde1a940d3f6f3"
+        },
+        {
           "version": "6.5.1",
           "buildVersion": "6.5.199",
           "date": "2026-12-30T00:22:07Z",
@@ -145,16 +155,6 @@
           "size": 30505730,
           "minOSVersion": "14.0",
           "sha256": "920b3859975006404b254f78fe48feebb5c1149aecbf3ce0f0db21cb02afa08c"
-        },
-        {
-          "version": "5.7.0",
-          "buildVersion": "50700",
-          "date": "2026-06-28T06:14:58Z",
-          "localizedDescription": "- 新增播放历史云同步\n- 收藏页新增分页缓存机制 (#3081 by @GeneralK1ng)\n- 修复快速选择数据源问题\n- 修复无法加载保存的播放进度\n----\n\n- 修复离线弹幕缓存回退异常，离线时弹幕加载更可靠\n- 修复 Android WebView 验证码处理的线程问题\n- 改进桌面端内置浏览器生命周期清理，减少资源残留和异常\n- 限制浏览器并发仅作用于数据源查询，降低无关浏览器任务受到影响的概率\n- 修复媒体选择器自动选择异常\n- 启动时会清理过期登录令牌，减少异常登录状态\n- 优化搜索结果和推荐列表的条目标识，减少重复条目导致的显示异常\n- 调整提示消息在主线程显示，提升提示弹出的稳定性\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v5.6.0...v5.7.0",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v5.7.0/ani-5.7.0.ipa",
-          "size": 30504854,
-          "minOSVersion": "14.0",
-          "sha256": "02b29bd984ff1cd55b5711e631096d01430217619ed3bd757886d9a4084ed47e"
         }
       ],
       "appPermissions": {
