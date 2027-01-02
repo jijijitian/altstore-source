@@ -1085,6 +1085,16 @@
       },
       "versions": [
         {
+          "version": "1.3.0",
+          "buildVersion": "108",
+          "date": "2027-01-02T14:57:56Z",
+          "localizedDescription": "## What's Changed 🧐\n\n### 新增\n\n- 支持英文和繁体中文界面，随系统语言切换；其他语言的系统显示英文。视频标签、分类、播放量和发布时间也会一并显示为界面语言。\n- iPhone 和 iPad 的搜索筛选改为搜索页顶部的一排按钮，可直接选择类型、排序、时间、时长、标签和厂商，选中后立即搜索。\n\n### 修复\n\n- 修复了横版视频在加载完成前进入全屏时保持竖屏的问题。\n- 修复了部分 iPhone 被误认为折叠屏，导致全屏不再旋转的问题。\n- 修复了从视频页进入作者页后，列表中的视频一直显示为灰色选中状态的问题。\n- 修复了首页和订阅加载时切换标签，返回后显示「CancellationError」的问题。\n- 修复了重复下载同一视频的同一清晰度时，旧任务顶替新任务的问题。\n- 修复了下载列表把文件大小显示成红色错误信息的问题。\n- 修复了 iPhone Duo 上显示搜索结果时仍保留清理历史按钮，误触会清空历史的问题。\n\n### 改进\n\n- 下载时不再频繁写入磁盘，下载列表的状态和进度更准确。\n- iPhone 的搜索页不再显示大标题，点击搜索框时页面不会跳动。\n- 清理搜索历史移至「最近搜索」旁的「清除」按钮。\n- 「系列影片」只在还有内容的一侧渐隐。\n- 收藏和播放清单加载完成后才能使用「选择」。\n- macOS 的搜索筛选按钮在有筛选条件时会着色。\n\n## 说明\n\n视频标题、简介和评论来自网站，不会翻译。\n\nmacOS 版本未公证，首次打开时需要在系统安全设置中允许。也可以在终端执行：\n\n```bash\nxattr -dr com.apple.quarantine /Applications/Hana.app\nopen /Applications/Hana.app\n```\n\n喜欢不妨点亮仓库的小星星～🌟\n\n方便的管理更新：[**添加到侧载工具**](https://sideload.celia.sh) ↗️",
+          "downloadURL": "https://gh-proxy.org/https://github.com/celia-sh/hana/releases/download/v1.3.0/Hana-iOS-1.3.0-108-unsigned.ipa",
+          "size": 8364075,
+          "minOSVersion": "26.0",
+          "sha256": "18e2db0252220d19a25b250751c6cb3c3572ede9028cca7cf058e300c43ba7e6"
+        },
+        {
           "version": "1.2.1",
           "buildVersion": "93",
           "date": "2027-01-01T10:56:20Z",
